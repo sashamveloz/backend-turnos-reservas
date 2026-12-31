@@ -1,0 +1,16 @@
+{
+  "name": "backend-turnos-reservas",
+  "version": "1.0.0",
+  "description": "Sistema de gestión de turnos y reservas",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "Sasha Veloz",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
